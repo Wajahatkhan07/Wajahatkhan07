@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I’m Wajahat Ahmed Khan 👋
 
-<!--
-**Wajahatkhan07/Wajahatkhan07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Business Analyst · Technical Project Manager · Cyber Security Graduate · SaaS Builder**
 
-Here are some ideas to get you started:
+I work at the intersection of business requirements, technical delivery and customer growth. I hold a BS in Cyber Security and have three years of business analysis and project management experience, with hands-on IT business development and sales experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently building: TrimLedger
+
+A live software-spend audit workspace for finance teams and founders, featuring vendor inventory, annualized spend analysis, renewal planning, exportable reports, and an optional private cloud workspace. Currently in public beta.
+
+**[Try TrimLedger](https://trimledger.netlify.app/)** · [Investor brief](https://trimledger.netlify.app/#investors)
+
+## Areas of focus
+
+- Business analysis and requirements engineering
+- Technical project management and stakeholder communication
+- SaaS product development and customer discovery
+- Cyber security and secure-by-design workflows
+- IT sales, business development and go-to-market strategy
+
+## Current goal
+
+Build useful, secure products, validate them with real users, and turn customer feedback into tangible improvements.
+
+Open to early-stage startup collaboration, accelerator programs and product-focused technical partnerships.
